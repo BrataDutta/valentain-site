@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    color: white;
+}
+
+/* Main Container */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 50px 30px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 0 40px rgba(255, 0, 100, 0.4);
+    animation: fadeIn 2s ease-in-out;
+
+    /* CENTER EVERYTHING INSIDE */
+    text-align: center;
+}
+
+/* Center Headings */
+h1, h2 {
+    text-align: center;
+    width: 100%;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #e44e8a;
+}
+
+/* Center Paragraph */
+p {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* Panda */
+.panda {
+    font-size: 90px;
+    margin-bottom: 15px;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Button */
+button {
+    display: block;
+    margin: 0 auto 30px auto; /* center button */
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    background: white;
+    color: #ff4b6e;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4b6e;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+/* Popup */
+.popup {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    color: #ff4b6e;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; tr
